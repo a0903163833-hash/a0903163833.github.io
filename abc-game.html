@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+<title>字母遊戲</title>
+
+<style>
+
+body{
+background:#FFE0F0;
+text-align:center;
+font-family:Microsoft JhengHei;
+}
+
+button{
+font-size:30px;
+padding:15px;
+margin:10px;
+}
+
+</style>
+
+</head>
+
+
+<body>
+
+<h1>🔤 找出字母 A</h1>
+
+
+<button onclick="check('A')">
+A
+</button>
+
+
+<button onclick="check('B')">
+B
+</button>
+
+
+<button onclick="check('C')">
+C
+</button>
+
+
+<h2 id="result"></h2>
+
+
+<script>
+
+function check(x)
+{
+if(x=="A")
+{
+result.innerHTML="🎉 答對了！";
+}
+else
+{
+result.innerHTML="😊 再試一次";
+}
+}
+
+</script>
+
+<br>
+
+<a href="index.html">
+🏠 回首頁
+</a>
+
+</body>
+
+</html>

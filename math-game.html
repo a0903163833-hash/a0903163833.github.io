@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+<title>數學遊戲</title>
+
+<style>
+
+body{
+background:#E8FFD9;
+text-align:center;
+font-family:Microsoft JhengHei;
+}
+
+button{
+font-size:25px;
+padding:15px;
+margin:10px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<h1>🔢 2 + 3 等於多少？</h1>
+
+
+<button onclick="answer(4)">
+4
+</button>
+
+<button onclick="answer(5)">
+5
+</button>
+
+<button onclick="answer(6)">
+6
+</button>
+
+
+<h2 id="msg"></h2>
+
+
+<script>
+
+function answer(n)
+{
+if(n==5)
+{
+msg.innerHTML="⭐ 太厲害了！";
+}
+else
+{
+msg.innerHTML="🤔 再想想看";
+}
+}
+
+</script>
+
+
+<a href="index.html">
+🏠 回首頁
+</a>
+
+
+</body>
+
+</html>

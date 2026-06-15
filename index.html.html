@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>🌈 小小探索家遊戲樂園</title>
+
+<style>
+*{
+    box-sizing:border-box;
+}
+
+body{
+    margin:0;
+    font-family:"Microsoft JhengHei", sans-serif;
+    background:linear-gradient(135deg,#87CEFA,#FFD1DC,#FFF7A8);
+    text-align:center;
+}
+
+header{
+    background:white;
+    padding:20px;
+    border-radius:0 0 30px 30px;
+    box-shadow:0 5px 15px #999;
+}
+
+h1{
+    color:#ff4081;
+}
+
+.star{
+    font-size:28px;
+    color:#ff9800;
+    font-weight:bold;
+}
+
+.container{
+    padding:20px;
+}
+
+.card{
+    background:white;
+    margin:20px auto;
+    max-width:600px;
+    padding:25px;
+    border-radius:30px;
+    box-shadow:0 6px 15px #888;
+}
+
+button{
+    border:none;
+    background:#4fc3f7;
+    color:white;
+    padding:12px 20px;
+    margin:8px;
+    font-size:20px;
+    border-radius:20px;
+    cursor:pointer;
+}
+
+button:hover{
+    transform:scale(1.1);
+}
+
+.answer{
+    font-size:24px;
+    margin-top:10px;
+    font-weight:bold;
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+<h1>🌈 小小探索家遊戲樂園 🌈</h1>
+<p>🐻 小熊老師說：「一起來學習吧！」</p>
+<div class="star">
+⭐ 星星：<span id="score">0</span>
+</div>
+</header>
+
+
+<div class="container">
+
+<!-- 遊戲1 -->
+<div class="card">
+<h2>🔤 字母小高手</h2>
+<p>請找出字母 A</p>
+
+<button onclick="checkLetter('A')">A</button>
+<button onclick="checkLetter('B')">B</button>
+<button onclick="checkLetter('C')">C</button>
+
+<div id="letterResult" class="answer"></div>
+
+</div>
+
+
+<!-- 遊戲2 -->
+
+<div class="card">
+
+<h2>🔢 數字加法遊戲</h2>
+
+<p id="mathQuestion">
+2 + 3 = ?
+</p>
+
+<button onclick="checkMath(4)">
+4
+</button>
+
+<button onclick="checkMath(5)">
+5
+</button>
+
+<button onclick="checkMath(6)">
+6
+</button>
+
+
+<div id="mathResult" class="answer"></div>
+
+</div>
+
+
+<!-- 遊戲3 -->
+
+<div class="card">
+
+<h2>🎨 顏色辨認</h2>
+
+<p>
+天空通常是什麼顏色？
+</p>
+
+<button onclick="checkColor('紅色')">
+紅色
+</button>
+
+<button onclick="checkColor('藍色')">
+藍色
+</button>
+
+<button onclick="checkColor('綠色')">
+綠色
+</button>
+
+
+<div id="colorResult" class="answer"></div>
+
+</div>
+
+
+</div>
+
+
+<script>
+
+let stars = 0;
+
+function addStar(){
+    stars++;
+    document.getElementById("score").innerText = stars;
+}
+
+
+// 字母
+function checkLetter(letter){
+
+if(letter=="A"){
+document.getElementById("letterResult")
+.innerHTML="🎉 太棒了！答對了！";
+
+addStar();
+
+}else{
+
+document.getElementById("letterResult")
+.innerHTML="😊 再試一次喔！";
+
+}
+
+}
+
+
+// 數學
+
+function checkMath(num){
+
+if(num==5){
+
+document.getElementById("mathResult")
+.innerHTML="🌟 好厲害！";
+
+addStar();
+
+}
+else{
+
+document.getElementById("mathResult")
+.innerHTML="🤔 想一想，再挑戰！";
+
+}
+
+}
+
+
+// 顏色
+
+function checkColor(color){
+
+if(color=="藍色"){
+
+document.getElementById("colorResult")
+.innerHTML="🎈 沒錯！天空是藍色！";
+
+addStar();
+
+}
+else{
+
+document.getElementById("colorResult")
+.innerHTML="🌼 再看看天空的顏色喔！";
+
+}
+
+}
+
+
+</script>
+
+
+</body>
+
+</html>
